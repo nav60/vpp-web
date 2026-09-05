@@ -1,0 +1,8 @@
+vpp-firewall-manager/
+├── backend/          # Python FastAPI service (your control plane)
+│   ├── vpp_client/   # VPP API communication layer
+│   ├── models/       # Pydantic data models
+│   ├── routes/       # REST API endpoints
+│   └── main.py
+├── frontend/         # React/Vue.js UI (we'll start with a simple one)
+└── docs/            # Your design specs
