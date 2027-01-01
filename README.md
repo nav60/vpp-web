@@ -6,3 +6,6 @@ We will use AI tools to design and develop the frontend for the VPP-based networ
 helpful resource 
 https://github.com/r12f/InFMon
 https://github.com/fdio/govpp
+
+https://opensourcetoolsntroubleshooting.blogspot.com/2026/12/dec-2026-testing-of-vpp-features.htm
+
